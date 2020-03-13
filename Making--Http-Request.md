@@ -60,7 +60,7 @@ fetch("URL",requestOptions )
 ```
 Now you're interested on axios. i get some good refereces for you jus click [HERE](https://malcoded.com/posts/react-http-requests-axios/)
 
->you can find an functional example [Here](https://github.com/Neoceryx/ReactBasic/tree/CreatingHttpRequest)
+>you can find an functional example [Here](https://github.com/Neoceryx/ReactBasic/blob/CreatingHttpRequest/my-reactapp/src/index.js#L123)
 Just lookout the **WeatherForecast** component in my-reactapp/src/index.js script
 These example works whit local storage and also whit a weather forecast API from https://www.weatherbit.io
 
