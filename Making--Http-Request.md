@@ -27,7 +27,7 @@ fetch("https://jsonplaceholder.typicode.com/posts")
 // End http request
 ```
  And that's it with that small code, now you are able to send requests.
- But maybe you need add more details to your request, like a headers or parameters. how i do that? Don't worry you can do that, just doing the following
+ But maybe you need add more details to your request, like a headers or parameters. how i do that? Don't worry you can do that just doing the following
 
 ```
 const requestOptions = {
@@ -58,7 +58,7 @@ fetch("URL",requestOptions )
 });
 // End http request
 ```
-Now you're interested on axios. i get some good refereces for you jus click [HERE](https://malcoded.com/posts/react-http-requests-axios/)
+Now if you're interested on axios. i get some good refereces for you jus click [HERE](https://malcoded.com/posts/react-http-requests-axios/)
 
 >you can find an functional example [Here](https://github.com/Neoceryx/ReactBasic/blob/CreatingHttpRequest/my-reactapp/src/index.js#L123)
 Just lookout the **WeatherForecast** component in my-reactapp/src/index.js script
